@@ -1,0 +1,20 @@
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# macOS system files
+.DS_Store
+Thumbs.db
+
+# Temp/cache folders
+Library/
+.cache/
+tmp/
+
+# Build outputs
+.expo/
+android/
+ios/
+web-build/

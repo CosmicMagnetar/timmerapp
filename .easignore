@@ -1,0 +1,13 @@
+# Ignore node_modules (handled automatically)
+node_modules/
+
+# Ignore logs
+*.log
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore caches and temp folders
+Library/
+.cache/
+tmp/
